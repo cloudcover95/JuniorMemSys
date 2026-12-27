@@ -1,4 +1,4 @@
-"""Inference-slice self-check for JuniorMemSys-Suite (additive, stdlib only).
+"""Inference-slice self-check for JuniorMemSys (additive, stdlib only).
 
 Checks the layer-stack tier pick, the close rule sha256(prev || pack || text)[:16],
 the 0.05 rate, loopback binding, and that the guarded flags stay false.

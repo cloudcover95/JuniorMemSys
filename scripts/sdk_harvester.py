@@ -13,7 +13,7 @@ def generate_hash(filepath: Path) -> str:
 
 def harvest_suite(root_dir: str = "."):
     snapshot = {
-        "suite_brand": "JuniorMemSys-Suite",
+        "suite_brand": "JuniorMemSys",
         "audit_timestamp": time.time(),
         "topology_version": "0.2.2",
         "binary_gate": "SVD_OMNI_CORE_PROTECTED",
@@ -34,7 +34,7 @@ def harvest_suite(root_dir: str = "."):
     output_path = root_path / "jms_audit_ledger.json"
     with open(output_path, "w") as f:
         json.dump(snapshot, f, indent=2)
-    print(f"[AUDIT] JuniorMemSys-Suite Ledger Generated: {output_path}")
+    print(f"[AUDIT] JuniorMemSys Ledger Generated: {output_path}")
 
 if __name__ == "__main__":
     harvest_suite()

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Self-check: trit-pack before layer pick, stack tiers, close rule (JuniorMemSys-Suite).
+"""Self-check: trit-pack before layer pick, stack tiers, close rule (JuniorMemSys).
 
 Additive check only. Pure stdlib. No bench, no LUT, no GGUF, no network.
 Layer stack: T0 Python trit (n < 512*512), T1 bit-plane numpy (n < 1024*1024),

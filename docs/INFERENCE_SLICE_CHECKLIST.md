@@ -1,6 +1,6 @@
 # Inference Slice Checklist
 
-Pre-push checklist for each additive slice on JuniorMemSys-Suite (companion to INFERENCE_SLICE.md, which stays unchanged).
+Pre-push checklist for each additive slice on JuniorMemSys (companion to INFERENCE_SLICE.md, which stays unchanged).
 
 1. `git pull` on `main`; confirm a clean tree.
 2. Pick a brand-new path; confirm it does not already exist.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Close-rule self-check v6 for JuniorMemSys-Suite (offline, stdlib only).
+"""Close-rule self-check v6 for JuniorMemSys (offline, stdlib only).
 
 Close rule: sha256(prev || pack || text)[:16]; trit rate 0.05.
 Ports touched: none (no quant). Flags: mint, socket, layer_one, fetch, ue5_launch all False.

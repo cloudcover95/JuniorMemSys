@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Inference-slice self-check for JuniorMemSys-Suite (JuniorCloud LLC).
+"""Inference-slice self-check for JuniorMemSys (JuniorCloud LLC).
 
 Additive, offline, stdlib-only utility. It documents and verifies the
 memory-suite inference slice contract:
@@ -82,7 +82,7 @@ def run_checks() -> list[str]:
 def main() -> int:
     errors = run_checks()
     report = {
-        "repo": "JuniorMemSys-Suite",
+        "repo": "JuniorMemSys",
         "trit_rate": TRIT_RATE,
         "close_rule": "sha256(prev || pack || text)[:16]",
         "bind_host": BIND_HOST,

@@ -1,6 +1,6 @@
 # Inference Slice
 
-Daily additive maintenance cadence for JuniorMemSys-Suite, run by the Inference Core bot (JuniorCloud LLC).
+Daily additive maintenance cadence for JuniorMemSys, run by the Inference Core bot (JuniorCloud LLC).
 
 ## Rules
 - Additive only: each slice adds one new file. Nothing is deleted.

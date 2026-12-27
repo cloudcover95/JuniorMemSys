@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Additive self-check for JuniorMemSys-Suite (JuniorCloud LLC, inference slice 2026-10-25).
+"""Additive self-check for JuniorMemSys (JuniorCloud LLC, inference slice 2026-10-25).
 
 Verifies the LLC engine agreements locally, with no network, no model pull, no GGUF:
 - trit-pack rate 0.05

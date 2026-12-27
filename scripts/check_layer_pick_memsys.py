@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Layer-pick self-check for JuniorMemSys-Suite (Inference Core lane, JuniorCloud LLC).
+"""Layer-pick self-check for JuniorMemSys (Inference Core lane, JuniorCloud LLC).
 
 Additive, standalone, stdlib only. Mirrors the layer stack:
   T0 Python trit   for n < 512*512

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Self-check: rate and close rule agreement for JuniorMemSys-Suite (additive, local only).
+"""Self-check: rate and close rule agreement for JuniorMemSys (additive, local only).
 
 Ports touched (names only): Home, OSai, FieldCore, Flagstaff, JuniorLLM.
 """

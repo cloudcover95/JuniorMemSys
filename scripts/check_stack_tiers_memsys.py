@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline stack-tier and close-rule self-check for JuniorMemSys-Suite.
+"""Offline stack-tier and close-rule self-check for JuniorMemSys.
 
 Additive Inference Core slice (JuniorCloud LLC). Stdlib only: no network,
 no sockets, no model pull, no GGUF, no bench, no LUT.

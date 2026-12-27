@@ -1,4 +1,4 @@
-# JuniorMemSys-Suite
+# JuniorMemSys
 
 **Current State**
 
