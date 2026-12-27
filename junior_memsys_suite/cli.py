@@ -30,9 +30,9 @@ def search(query: str = typer.Option(..., "--query"), wing: Optional[str] = None
     typer.echo(f"[OK] Found {len(results)} coherent states via Bit Drift.")
 
 @app.command()
-def wake_up(host: str = "0.0.0.0", port: int = 8080):
+def wake_up(host: str = "127.0.0.1", port: int = 8080):
     typer.echo(f"Booting JCLLC Edge Node on {host}:{port}")
-    uvicorn.run("junior_memsys_suite.server:app", host=host, port=port)
+    uvicorn.run("server:app", host=host, port=port)  # server.py is repo-root
 
 if __name__ == "__main__":
     app()

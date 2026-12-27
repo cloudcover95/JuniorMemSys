@@ -7,7 +7,10 @@ from pathlib import Path
 from openai import OpenAI
 from groq import Groq
 from junior_memsys_suite.core.palace import MemoryPalace
-from junior_memsys_suite.pipelines.dataset_miner import DatasetMiner
+try:
+    from pipelines.dataset_miner import DatasetMiner
+except ImportError:  # root pipelines/ not on path
+    DatasetMiner = None
 
 class QABenchmarkPipeline:
     def __init__(self, provider="ollama", api_key=None, model="mistral"):

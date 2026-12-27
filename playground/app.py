@@ -4,7 +4,10 @@ import requests
 import json
 from junior_memsys_suite.core.palace import MemoryPalace
 from junior_memsys_suite.core.knowledge_graph import TopologicalKnowledgeGraph
-from junior_memsys_suite.pipelines.dataset_miner import DatasetMiner
+try:
+    from pipelines.dataset_miner import DatasetMiner
+except ImportError:  # root pipelines/ not on path
+    DatasetMiner = None
 from junior_memsys_suite.config import settings
 
 st.set_page_config(page_title="JuniorMemSys | TDA Command Node", layout="wide")
