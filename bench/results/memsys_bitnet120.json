@@ -1,0 +1,50 @@
+{
+ "slice": "memsys_bitnet120",
+ "records": 5445,
+ "same_domain_at5": {
+  "canonical_trit_hold": 0.5209,
+  "canonical_trit_measured": 0.5209,
+  "queries_stride17": 321,
+  "two_stage_tanimoto_rerank": 0.5315,
+  "two_stage_circumference_rerank": 0.4798
+ },
+ "weights_3b_4b": {
+  "config": {
+   "vocab": 32768,
+   "dim": 3072,
+   "layers": 32,
+   "ternary_params": 3221225472,
+   "tq2_0_weights_GB_reported": 0.844,
+   "total_model_GB_reported": 1.032
+  },
+  "embedding_table_bytes": {
+   "fp16": 201326592,
+   "i2s": 25165824,
+   "base243": 20132659,
+   "i2s_vs_fp16_ratio": 8
+  },
+  "memsys_index_bytes_5445": {
+   "fp16_dim64_B": 696960,
+   "i2s_dim64_B": 87120,
+   "base243_dim64_B": 70785
+  },
+  "per_record_dim64": {
+   "fp16_dim64_B": 128,
+   "i2s_dim64_B": 16,
+   "base243_dim64_B": 13
+  }
+ },
+ "scan_100k_dim64": {
+  "kept_gate-320": 3904,
+  "seconds_x86_python": 0.858,
+  "rows_per_s": 116606
+ },
+ "training_data_findings": [
+  "MathForge scale115: data-scale +0.0641 masked acc is the win, not lambda tuning",
+  "curated cap256 @5 0.3738 << full 0.5209: training diversity != retrieval index",
+  "candidate6097 @5 0.5148 < canonical 0.5209: more data, worse retrieval (not adopted)"
+ ],
+ "verdict": "two-stage rerank candidates only if >= canonical; I2_S index storage 8x under FP16 at equal dim; TQ2_0 2-bit/trit is the 4B weight format, MemSys index aligns to the same packing",
+ "elapsed_s": 9.4,
+ "watts_measured": false
+}
